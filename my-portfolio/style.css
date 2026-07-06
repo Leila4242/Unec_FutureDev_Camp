@@ -1,0 +1,209 @@
+:root {
+    --primary-color: #394032;
+    --primary-hover: #1E2019;
+    --bg-color: #f9fafb;
+    --text-main: #000000;
+    --text-muted: #6b7280;
+    --card-bg: #ffffff;
+    --border-color: #e5e7eb;
+    --border-radius: 8px;
+    --transition: all 0.3s ease;
+    }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    /* Səhifəni mərkəzə yığmaq üçün */
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+        /* 3. Başlıq və Naviqasiya (Flexbox istifadəsi) */
+header {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+header h2 {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap; /* Mobildə alt-alta düşməsi üçün */
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* 4. Bölmələr (Sections) */
+        section {
+            background-color: var(--card-bg);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border-color);
+            color: var(--primary-color);
+        }
+
+        /* 5. Cədvəl Dizaynı (Education) */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Xətləri birləşdirir */
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #f3f4f6;
+            font-weight: 600;
+        }
+
+        tr:hover td {
+            background-color: #f9fafb; /* Sətirin üzərinə gələndə rəngin dəyişməsi */
+        }
+
+        /* 6. Siyahılar (Skills və Projects) */
+        ul {
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        ul li {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        ol {
+            padding-left: 1.5rem;
+        }
+
+        ol li {
+            margin-bottom: 1.5rem;
+        }
+
+        ol li a {
+            font-weight: 600;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        ol li a:hover {
+            text-decoration: underline;
+        }
+
+        ol li p {
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        /* 7. Forma Dizaynı (Contact) */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem; /* Elementlər arası məsafə */
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1); /* Seçiləndə kənar effekti */
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        button {
+            padding: 0.75rem 1.5rem;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            align-self: flex-start; /* Düyməni sola sıxır */
+        }
+
+        button:hover {
+            background-color: var(--primary-hover);
+        }
+
+        /* 8. Mobil Uyğunluq (Responsive Design) */
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+            
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            th, td {
+                padding: 0.75rem;
+                font-size: 0.9rem;
+            }
+        }

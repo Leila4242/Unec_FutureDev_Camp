@@ -4,91 +4,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <center>
-    <h1>Leyla Aliyeva</h1>
-    <h2>Aspring Software Developer</h2>
-    <a href="">Home</a> |
-    <a href="#Education">Education</a> |
-    <a href="#Skills">Skills</a> |
-    <a href="#My Projects">My Projects</a> |
-    <a href="#Contact">Contact</a> 
-    </center>
 
-    <br><br><hr>
+    <!-- Başlıq və Naviqasiya -->
+    <header id="Home">
+        <h1>Leyla Aliyeva</h1>
+        <h2>Aspiring Software Developer</h2>
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#Education">Education</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Projects">My Projects</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
 
-    <h3 id="Education">Education</h3>
-    <table border = "1" bordercolor = "black">
-        <tr>
-            <th>Institution</th>
-            <th>Year</th>
-        </tr>
-        <tr>
-            <td>Azerbaijan State University of Economics</td>
-            <td>09/2023 – Present</td>
-        </tr>
-    </table>
-    
-    <br>
-    
-    <table border = "1" bordercolor = "black">
-        <tr>
-            <th>Institution</th>
-            <th>Year</th>
-        </tr>
-        <tr>
-            <td>Holberton School</td>
-            <td>11/2025 – Present</td>
-        </tr>
-    </table>
+    <!-- Təhsil Bölməsi -->
+    <section id="Education">
+        <h3>Education</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Institution</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Azerbaijan State University of Economics</td>
+                    <td>09/2023 – Present</td>
+                </tr>
+                <tr>
+                    <td>Holberton School</td>
+                    <td>11/2025 – Present</td>
+                </tr>
+                <tr>
+                    <td>Peerstack Academy</td>
+                    <td>11/2025 – 04/2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
-    <br>
+    <!-- Bacarıqlar Bölməsi -->
+    <section id="Skills">
+        <h3>Skills</h3>
+        <h4 style="margin-bottom: 1rem; color: var(--text-muted);">Programming Languages</h4>
+        <ul>
+            <li>C</li>
+            <li>Python</li>
+            <li>Ruby</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+        </ul>
+    </section>
 
-    <table border = "1" bordercolor = "black">
-        <tr>
-            <th>Institution</th>
-            <th>Year</th>
-        </tr>
-        <tr>
-            <td>Peerstack Academy</td>
-            <td>11/2025 – 04/2026</td>
-        </tr>
-    </table>
+    <!-- Layihələr Bölməsi -->
+    <section id="Projects">
+        <h3>My Projects</h3>
+        <ol>
+            <li>
+                <a href="https://github.com/ehmedlicelal/Dargah" target="_blank">Dargah</a>
+                <p>Official Digital Monitoring & Smart Services Platform for Nərimanov District, Baku, Azerbaijan.</p>
+            </li>
+            <li>
+                <a href="https://github.com/1brah1m0f/PostFlow" target="_blank">PostFlow</a>
+                <p>A social media scheduling app that lets users connect their Instagram accounts, upload media, write captions (with AI generation), and schedule posts.</p>
+            </li>
+            <li>
+                <a href="https://github.com/Leila4242/HolbieTrack" target="_blank">HolbieTrack</a>
+                <p>For Tracking Students development and scheulding events for course.</p>
+            </li>
+        </ol>
+    </section>
 
-    <br><br><hr>
-
-    <h3 id="Skills">Skills</h3>
-    <h4>Programming Languages</h4>
-    <ul>
-        <li>C</li>
-        <li>Python</li>
-        <li>Ruby</li>
-        <li>JavaScript</li>
-        <li>SQL</li>
-    </ul>
-
-    <br><br><hr>
-
-    <h3 id = "My Projects">My Projects</h3>
-    <ol>
-        <li><a href="https://github.com/ehmedlicelal/Dargah">Dargah</a><p>Official Digital Monitoring & Smart Services Platform for Nərimanov District, Baku, Azerbaijan.</p></li>
-        <li><a href="https://github.com/1brah1m0f/PostFlow">PostFlow</a><p>A social media scheduling app that lets users connect their Instagram accounts, upload media, write captions (with AI generation), and schedule posts to be automatically published at a chosen time.</p></li>
-        <li><a href="https://github.com/Leila4242/HolbieTrack">HolbieTrack</a><p>For Tracking Students development and scheulding events for course</p></li> 
-    </ol>
-
-    <br><br><hr>
-
-    <h3 id = "Contact">Contact</h3>
-    <form>
-        <input type="text" placeholder="Your name">
-        <br><br>
-        <input type="email" placeholder="Your Email">
-        <br><br>
-        <textarea placeholder="Your message"></textarea>
-        <br><br>
-        <button type="submit">Submit</button>
-    </form>
+    <!-- Əlaqə Bölməsi -->
+    <section id="Contact">
+        <h3>Contact Me</h3>
+        <form action="#" method="POST">
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
 
 </body>
 </html>
